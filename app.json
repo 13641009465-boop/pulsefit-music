@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "PulseFit Music",
+    "slug": "pulsefit-music",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSAppleMusicUsageDescription": "PulseFit uses Apple Music to search and play songs that drive workout sessions."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#151821"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
